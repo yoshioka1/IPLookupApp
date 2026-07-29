@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4e9830a2735ac310e680fd145ab8b79c" label="IPAddressInfo" max_length="40" name="x_2139826_iplookup_ipaddressinfo" type="collection"/>
+</database>
